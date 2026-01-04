@@ -1,0 +1,116 @@
+# ================================
+# Python Sanal Ortam
+# ================================
+venv/
+.venv/
+env/
+.env/
+ENV/
+
+# ================================
+# Python Cache
+# ================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# ================================
+# HuggingFace / ML Model Cache
+# ================================
+.cache/
+*.h5
+*.ckpt
+*.bin
+*.safetensors
+models/
+huggingface/
+
+# ================================
+# IDE / Editör
+# ================================
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+.settings/
+*.sublime-project
+*.sublime-workspace
+
+# ================================
+# Jupyter Notebooks
+# ================================
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ================================
+# Streamlit
+# ================================
+.streamlit/secrets.toml
+
+# ================================
+# OS Dosyaları
+# ================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ================================
+# Environment Variables
+# ================================
+.env
+.env.local
+.env.*.local
+*.env
+
+# ================================
+# Logs
+# ================================
+*.log
+logs/
+npm-debug.log*
+
+# ================================
+# Test & Coverage
+# ================================
+.coverage
+.pytest_cache/
+htmlcov/
+.tox/
+.nox/
+coverage.xml
+*.cover
+*.coverage
+.hypothesis/
+
+# ================================
+# Benchmark Sonuçları (opsiyonel)
+# ================================
+results/
+outputs/
+benchmarks/
+
